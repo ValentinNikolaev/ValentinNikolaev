@@ -1,3 +1,5 @@
+![A cheerful PHP elephant has smashed a flowerpot while an unimpressed Go gopher looks on and a cat reaches for coffee.](assets/profile-workshop.png)
+
 # Valentin Nikolaev
 
 **Backend engineering · Go & PHP**
