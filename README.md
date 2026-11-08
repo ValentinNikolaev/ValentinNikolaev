@@ -1,50 +1,31 @@
-# Oh, hi 👋
+# Valentin Nikolaev
 
-I'm Valentin. I build backends in Go and PHP, and tools that save someone a repetitive job.
+**Backend engineering · Go & PHP**
 
-A lot of my work involves getting services to talk to each other, moving messages around, and being able to explain what happened afterwards. I like clear contracts, useful logs and documentation that answers the next person's question.
-
-From Kyiv, now based near Rome.
-
-## What I'm building here
-
-- [PHP Upgrade Preflight](https://github.com/ValentinNikolaev/php-upgrade-preflight)
-
-  A look at Composer dependencies, PHP compatibility and source risks before an upgrade, while there's still time to plan it.
-
-- [Job Intelligence](https://github.com/ValentinNikolaev/job-intelligence)
-
-  My job-search workflow. Codex helps with judgement and writing, while code collects vacancies and checks the results.
-
-- [Agent Skills](https://github.com/ValentinNikolaev/agent-skills)
-
-  Workflows for Codex and Claude Code, covering reviews, documentation, memory and writing. Maintained in one place and generated for both.
-
-- [PHP Analysis Tools Catalog](https://github.com/ValentinNikolaev/php-analysis-tools-catalog)
-
-  PHP tools for static analysis, code quality, refactoring and security, gathered in one place so they're easier to find and compare.
-
-I like production to be uneventful. I've never felt it owed me entertainment.
-
-## Elsewhere
+From Kyiv, based near Rome.
 
 [LinkedIn](https://www.linkedin.com/in/valentinnikolaev/) · [Telegram](https://t.me/Mustdie1bit)
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=ValentinNikolaev.ValentinNikolaev)
+I build backends and tools that take repetitive work off people's hands. A lot of my work involves getting services to talk to each other, moving messages around, and being able to explain what happened afterwards.
 
-<details>
-<summary>⌨️ What I've been typing lately</summary>
+## Selected projects
 
-<!--START_SECTION:waka-->
+### [PHP Upgrade Preflight](https://github.com/ValentinNikolaev/php-upgrade-preflight)
 
-```txt
-SQL              12 hrs 39 mins        ██████████████▒░░░░░░░░░░   57.25 %
-YAML             4 hrs 40 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.14 %
-Go               3 hrs 18 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   15.00 %
-Markdown         1 hr 23 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.29 %
-XML              2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
-```
+Checks Composer dependencies, PHP compatibility and source code for upgrade issues before you make changes. Currently in public beta.
 
-<!--END_SECTION:waka-->
+### [Job Intelligence](https://github.com/ValentinNikolaev/job-intelligence)
 
-</details>
+My job-search workflow. Code collects vacancies and checks the results, while Codex helps assess roles and prepare application drafts.
+
+### [Agent Plugins](https://github.com/ValentinNikolaev/agent-skills)
+
+Reusable workflows for Codex and Claude Code, covering code review, documentation, project memory and writing. Maintained in one place and generated for both.
+
+### [PHP Analysis Tools Catalog](https://github.com/ValentinNikolaev/php-analysis-tools-catalog)
+
+PHP tools for static analysis, code quality, refactoring and security, gathered in one place so they're easier to find and compare. [Search the catalog](https://valentinnikolaev.github.io/php-analysis-tools-catalog/).
+
+## How I work
+
+I like clear contracts, useful logs and documentation that answers the next person's question. I like production to be uneventful. I've never felt it owed me entertainment.
