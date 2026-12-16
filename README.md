@@ -12,17 +12,13 @@ I build backends and tools that take repetitive work off people's hands. A lot o
 
 ## Selected projects
 
-### [PHP Upgrade Preflight](https://github.com/ValentinNikolaev/php-upgrade-preflight)
-
-Checks Composer dependencies, PHP compatibility and source code for upgrade issues before you make changes. Currently in public beta.
-
-### [Job Intelligence](https://github.com/ValentinNikolaev/job-intelligence)
-
-My job-search workflow. Code collects vacancies and checks the results, while Codex helps assess roles and prepare application drafts.
-
 ### [Agent Plugins](https://github.com/ValentinNikolaev/agent-skills)
 
 Reusable workflows for Codex and Claude Code, covering code review, documentation, project memory and writing. Maintained in one place and generated for both.
+
+### [PHP Upgrade Preflight](https://github.com/ValentinNikolaev/php-upgrade-preflight)
+
+Checks Composer dependencies, PHP compatibility and source code for upgrade issues before you make changes. Currently in public beta.
 
 ### [PHP Analysis Tools Catalog](https://github.com/ValentinNikolaev/php-analysis-tools-catalog)
 
